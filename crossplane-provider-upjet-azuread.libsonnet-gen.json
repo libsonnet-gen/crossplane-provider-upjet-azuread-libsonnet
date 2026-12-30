@@ -1,0 +1,10 @@
+{
+  "description": "crossplane-provider-upjet-azuread jsonnet library",
+  "groups": "azuread.upbound.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/crossplane-contrib/provider-upjet-azuread",
+    "crdPath": "package/crds",
+    "versionLimit": 4
+  }
+}
